@@ -1,4 +1,4 @@
-## # Requirements
+## Requirements
 * httparty >= 0.13.7, ~> 0.13
 
 ## Configuration
